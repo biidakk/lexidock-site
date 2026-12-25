@@ -1,0 +1,18 @@
+/* Lexidock website: the game's golden-hour colours, plain and readable. */
+:root { --sky1:#FFE7AE; --sky2:#F49C6A; --sea:#127A86; --ink:#2B2118; --soft:#6B5A48; --cream:#FFF8EC; --edge:#E9C99A; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       color:var(--ink); background: linear-gradient(var(--sky1), var(--sky2) 260px, #2FA3A8 260px, #0C5E68) fixed; line-height:1.6; }
+header { text-align:center; padding:40px 16px 24px; }
+header h1 { margin:0; font-size:44px; color:var(--cream); text-shadow:0 3px 0 #0C5E68; }
+header p { margin:8px auto 0; display:inline-block; background:var(--cream); padding:6px 18px; border-radius:20px; font-weight:700; }
+nav { text-align:center; margin:12px 0 0; }
+nav a { display:inline-block; margin:4px; padding:8px 16px; border-radius:18px; background:rgba(255,248,236,.85); color:var(--sea); font-weight:700; text-decoration:none; }
+main { max-width:760px; margin:0 auto 40px; background:var(--cream); border:1px solid var(--edge); border-radius:22px; padding:28px 28px 20px; }
+h2 { color:var(--sea); margin-top:28px; }
+h3 { margin-bottom:4px; }
+.lang { text-align:right; font-weight:700; }
+.lang a { color:var(--sea); }
+.small { color:var(--soft); font-size:14px; }
+a { color:var(--sea); }
+footer { text-align:center; color:var(--cream); padding:0 16px 30px; font-size:14px; }
